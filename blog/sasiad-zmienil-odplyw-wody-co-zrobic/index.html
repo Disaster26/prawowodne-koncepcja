@@ -173,6 +173,44 @@ footer .bot{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-t
 .cta h2{color:#fff;margin-top:0;font-size:26px}.cta p{margin-bottom:18px}
 .cookie{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:560px;background:#fff;border:1px solid var(--line);box-shadow:0 8px 28px rgba(15,36,41,.16);border-radius:6px;padding:14px 16px;font-size:14px;display:flex;gap:14px;align-items:center}
 .cookie[hidden]{display:none}.cookie p{margin:0;flex:1}.cookie button{font:inherit;font-weight:650;background:var(--teal);color:#fff;border:0;border-radius:4px;padding:10px 14px;cursor:pointer}
+/* podstrony */
+.spec h3 a{color:inherit;text-decoration:none;display:flex;gap:10px;align-items:baseline}.spec h3 a:hover{color:var(--water)}
+.ph .lead2{font-size:clamp(17px,1.5vw,19px);color:var(--mut);max-width:44em;margin:0}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:64px;align-items:start}
+.lay .art{margin:0;max-width:760px}
+.art h2{font-size:clamp(24px,2.4vw,30px);margin-top:1.5em}
+.art ol,.art ul{padding-left:1.3em}.art li{margin-bottom:.45em}
+.art a{overflow-wrap:anywhere}
+.inl{border-left:3px solid var(--water2);background:var(--alt);padding:12px 16px;font-weight:600;color:var(--ink)}
+.inl a{color:var(--ink)}
+.side{position:sticky;top:96px;display:grid;gap:22px}
+.box{border:1px solid var(--line);border-radius:6px;padding:22px 22px 24px;background:#fff}
+.box h2{font-size:21px;margin-bottom:8px}.box p{font-size:15.5px;color:var(--mut)}
+.box.tealbox{background:var(--teal);border-color:var(--teal);color:#dce8eb}.box.tealbox h2{color:#fff}.box.tealbox p{color:#dce8eb}
+.box.tealbox .tl{display:block;color:#fff;font-weight:650;font-size:19px;text-decoration:none;margin:4px 0 16px}
+.box ul{list-style:none;margin:0;padding:0}.box li{border-top:1px solid var(--line)}
+.box li a{display:block;padding:10px 0;color:var(--txt);text-decoration:none;font-size:15.5px;line-height:1.4}.box li a:hover{color:var(--water)}
+.box li a[aria-current=page]{color:var(--water);font-weight:650}
+@media(max-width:980px){.lay{grid-template-columns:1fr;gap:40px}.side{position:static}}
+.slist{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.slist li{border-top:1px solid var(--line)}
+.slist a{display:grid;gap:6px;padding:24px 0 26px;text-decoration:none;color:inherit}
+.slist h2{font-size:clamp(21px,2vw,25px);margin:0;display:flex;gap:10px;align-items:baseline}
+.slist h2 .lv{width:16px;height:12px}
+.slist p{margin:0;color:var(--mut);font-size:16px}
+.slist .go{font-weight:650;color:var(--water);font-size:15.5px}
+.slist a:hover h2{color:var(--water)}
+@media(max-width:760px){.slist{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:400px minmax(0,1fr);gap:60px;align-items:start}
+.about figure{margin:0;position:sticky;top:96px}.about figure img{border-radius:6px;width:100%}
+.about figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+.pubs{list-style:none;margin:0;padding:0}.pubs li{border-top:1px solid var(--line);padding:16px 0}.pubs li:last-child{border-bottom:1px solid var(--line)}
+.pubs b{color:var(--ink);font-weight:600}
+.art .pubs{padding-left:0}.art .pubs li{margin:0}
+.dark a.btn{color:var(--ink)}.dark a.btn:hover{color:var(--ink)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+.team div{border-top:2px solid var(--water2);padding-top:14px}.team b{display:block;color:var(--ink);font-size:18px}.team span{color:var(--mut);font-size:15.5px}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:34px}.about figure{position:static;max-width:420px}.team{grid-template-columns:1fr}}
 @media(max-width:560px){section{padding:64px 0}.ph{padding:40px 0 34px}.ph h1{font-size:31px}}
 @media(max-width:600px){.hero{min-height:calc(100svh - 72px);align-items:flex-start}.hero .wrap{padding-top:34px;padding-bottom:34px}.hero h1{font-size:29px;margin-bottom:14px}.hero .lead{font-size:16px;line-height:1.55;margin-bottom:26px}.waterline{display:none}.hero .acts{gap:12px 18px}.hero .acts a.plain{font-size:15px}.btn{padding:14px 20px}.cookie{font-size:13px;padding:8px 10px;gap:10px;left:8px;right:8px;bottom:8px}.cookie button{padding:9px 12px}}
 <style>
@@ -197,10 +235,10 @@ footer .bot{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-t
 <a class="logo" href="../../" aria-label="Prawo wodne - strona główna"><svg class="lv" viewBox="0 0 22 16" aria-hidden="true"><path d="M5 1h12L11 9z" fill="currentColor"/><path d="M1 11.5h20M5 14.5h12" stroke="currentColor" stroke-width="1.6"/></svg><span><b>Prawo wodne</b><small>Kancelaria Radcy Prawnego Piotr Tarkowski</small></span></a>
 <nav class="nav" id="menu" aria-label="Menu główne">
 <a href="../../">Strona główna</a>
-<a href="../../#specjalizacje">Specjalizacje</a>
-<a href="../../#o-kancelarii">O kancelarii</a>
+<a href="../../specjalizacje/">Specjalizacje</a>
+<a href="../../o-kancelarii/">O kancelarii</a>
 <a href="../../blog/" aria-current="page">Blog</a>
-<a href="../../#kontakt">Kontakt</a>
+<a href="../../kontakt/">Kontakt</a>
 </nav>
 <a class="tel" href="tel:+48783651460" aria-label="Zadzwoń: +48 783 651 460"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6.6 3.5 9 3l1.6 4.2-2 1.4a12 12 0 0 0 6.8 6.8l1.4-2L21 15l-.5 2.4A2.6 2.6 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6 2.6 2.6 0 0 1 6.6 3.5z"/></svg><span>+48 783 651 460</span></a>
 <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -222,7 +260,7 @@ footer .bot{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-t
 <h2>Jak się przygotować</h2>
 <p>Rób zdjęcia i nagrania z datami w czasie opadów, zbieraj pisma do i od urzędu, zapisuj, kiedy pojawiły się zmiany na działce sąsiada. Dobrze udokumentowany stan faktyczny to podstawa całej sprawy.</p>
 <div class="author"><svg class="lv" viewBox="0 0 22 16" aria-hidden="true"><path d="M5 1h12L11 9z" fill="currentColor"/><path d="M1 11.5h20M5 14.5h12" stroke="currentColor" stroke-width="1.6"/></svg><div><b>Piotr Tarkowski</b><p>Radca prawny (KR-2838), zajmuje się prawem wodnym od 2011 r. Autor komentarza do Prawa wodnego (C.H. Beck, 2019).</p></div></div>
-<div class="cta"><h2>Masz podobną sprawę?</h2><p>Opisz ją krótko, a przeanalizujemy wstępnie dokumenty i przygotujemy propozycję pomocy.</p><a class="btn" href="../../#kontakt">Opisz swoją sprawę</a></div>
+<div class="cta"><h2>Masz podobną sprawę?</h2><p>Opisz ją krótko, a przeanalizujemy wstępnie dokumenty i przygotujemy propozycję pomocy.</p><a class="btn" href="../../kontakt/">Opisz swoją sprawę</a></div>
 </article></div></section>
 <section class="alt"><div class="wrap"><div class="sep"><h2>Inne wpisy</h2></div><div class="posts" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"><a class="post" href="../../blog/pozwolenie-wodnoprawne-czy-zgloszenie/"><img src="../../img/wpis-zastawka-800.webp" srcset="../../img/wpis-zastawka-480.webp 480w, ../../img/wpis-zastawka-800.webp 800w" sizes="(max-width:620px) 100vw, (max-width:900px) 50vw, 380px" width="800" height="600" alt="Zastawka z piętrzeniem wody na rzece" loading="lazy"><div><p class="meta">Pozwolenia wodnoprawne · 24 listopada 2026</p><h3>Pozwolenie wodnoprawne czy zgłoszenie? Od czego zacząć przed inwestycją przy wodzie</h3><p>Staw, pomost, przepust pod zjazdem albo wylot deszczówki do rowu - kiedy wystarczy zgłoszenie wodnoprawne, a kiedy potrzebne jest pozwolenie.</p></div></a><a class="post" href="../../blog/row-melioracyjny-na-dzialce-kto-odpowiada/"><img src="../../img/wpis-row-800.webp" srcset="../../img/wpis-row-480.webp 480w, ../../img/wpis-row-800.webp 800w" sizes="(max-width:620px) 100vw, (max-width:900px) 50vw, 380px" width="800" height="600" alt="Rów melioracyjny wzdłuż drogi" loading="lazy"><div><p class="meta">Melioracje i spółki wodne · 12 listopada 2026</p><h3>Rów melioracyjny na działce: kto odpowiada za jego utrzymanie</h3><p>Kupiłeś działkę z rowem albo drenowaniem? Wyjaśniamy, kto ma obowiązek utrzymania urządzeń melioracji wodnych i co daje spółka wodna.</p></div></a></div></div></section>
 </main>
@@ -230,12 +268,12 @@ footer .bot{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-t
 <div class="cols">
 <div><h3>Kancelaria Radcy Prawnego Piotr Tarkowski</h3><p>Przy Rondzie 55/3, 31-547 Kraków</p><p>NIP 676-225-72-49, nr wpisu KR-2838</p></div>
 <div><h3>Kontakt</h3><p><a href="tel:+48783651460">+48 783 651 460</a></p><p><a href="mailto:kancelaria.tarkowski@o2.pl">kancelaria.tarkowski@o2.pl</a></p><p>pon.-pt. 8:00-16:00</p></div>
-<div><h3>Na stronie</h3><p><a href="../../#specjalizacje">Specjalizacje</a></p><p><a href="../../blog/">Blog</a></p><p><a href="../../polityka-prywatnosci.html">Polityka prywatności</a></p></div>
+<div><h3>Na stronie</h3><p><a href="../../specjalizacje/">Specjalizacje</a></p><p><a href="../../o-kancelarii/">O kancelarii</a></p><p><a href="../../blog/">Blog</a></p><p><a href="../../kontakt/">Kontakt</a></p><p><a href="../../polityka-prywatnosci/">Polityka prywatności</a></p></div>
 </div>
 <div class="bot"><span>&copy; 2026 Kancelaria Radcy Prawnego Piotr Tarkowski<br><small style="opacity:.75">Zdjęcia: Wikimedia Commons, CC BY-SA 4.0 (Agnieszka Kwiecień, Grzegorz W. Tężycki, MOs810)</small></span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=prawowodne.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
 </div>
 </div></footer>
-<div class="cookie" id="cookie" hidden><p>Strona używa tylko niezbędnych plików cookies (<a href="../../polityka-prywatnosci.html">szczegóły</a>).</p><button type="button" id="cookieOk">Rozumiem</button></div>
+<div class="cookie" id="cookie" hidden><p>Strona używa tylko niezbędnych plików cookies (<a href="../../polityka-prywatnosci/">szczegóły</a>).</p><button type="button" id="cookieOk">Rozumiem</button></div>
 <script>(function(){var c=document.getElementById('cookie');try{if(!localStorage.getItem('pw_cookie'))c.hidden=false}catch(e){c.hidden=false}document.getElementById('cookieOk').onclick=function(){c.hidden=true;try{localStorage.setItem('pw_cookie','1')}catch(e){}};
 var b=document.querySelector('.burger'),m=document.getElementById('menu');b.onclick=function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)};m.addEventListener('click',function(e){if(e.target.tagName=='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
 var f=document.querySelector('form.f');if(f)f.onsubmit=function(e){e.preventDefault();f.querySelector('.msg').style.display='block'};
